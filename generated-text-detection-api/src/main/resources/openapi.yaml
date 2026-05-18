@@ -1,0 +1,113 @@
+openapi: 3.0.1
+info:
+  title: generated-text-detection-api
+  version: 1.0.0
+paths:
+  /api/users:
+    get:
+      summary: List User
+    post:
+      summary: Create User
+  /api/users/{id}:
+    get:
+      summary: Get User by id
+    put:
+      summary: Update User
+    delete:
+      summary: Delete User
+  /api/roles:
+    get:
+      summary: List Role
+    post:
+      summary: Create Role
+  /api/roles/{id}:
+    get:
+      summary: Get Role by id
+    put:
+      summary: Update Role
+    delete:
+      summary: Delete Role
+  /api/text-submissions:
+    get:
+      summary: List TextSubmission
+    post:
+      summary: Create TextSubmission
+  /api/text-submissions/{id}:
+    get:
+      summary: Get TextSubmission by id
+    put:
+      summary: Update TextSubmission
+    delete:
+      summary: Delete TextSubmission
+  /api/preprocessed-texts:
+    get:
+      summary: List PreprocessedText
+    post:
+      summary: Create PreprocessedText
+  /api/preprocessed-texts/{id}:
+    get:
+      summary: Get PreprocessedText by id
+    put:
+      summary: Update PreprocessedText
+    delete:
+      summary: Delete PreprocessedText
+  /api/detection-results:
+    get:
+      summary: List DetectionResult
+    post:
+      summary: Create DetectionResult
+  /api/detection-results/{id}:
+    get:
+      summary: Get DetectionResult by id
+    put:
+      summary: Update DetectionResult
+    delete:
+      summary: Delete DetectionResult
+  /api/detection-models:
+    get:
+      summary: List DetectionModel
+    post:
+      summary: Create DetectionModel
+  /api/detection-models/{id}:
+    get:
+      summary: Get DetectionModel by id
+    put:
+      summary: Update DetectionModel
+    delete:
+      summary: Delete DetectionModel
+  /api/datasets:
+    get:
+      summary: List Dataset
+    post:
+      summary: Create Dataset
+  /api/datasets/{id}:
+    get:
+      summary: Get Dataset by id
+    put:
+      summary: Update Dataset
+    delete:
+      summary: Delete Dataset
+  /api/dataset-records:
+    get:
+      summary: List DatasetRecord
+    post:
+      summary: Create DatasetRecord
+  /api/dataset-records/{id}:
+    get:
+      summary: Get DatasetRecord by id
+    put:
+      summary: Update DatasetRecord
+    delete:
+      summary: Delete DatasetRecord
+  /api/model-evaluations:
+    get:
+      summary: List ModelEvaluation
+    post:
+      summary: Create ModelEvaluation
+  /api/model-evaluations/{id}:
+    get:
+      summary: Get ModelEvaluation by id
+    put:
+      summary: Update ModelEvaluation
+    delete:
+      summary: Delete ModelEvaluation

@@ -1,0 +1,8 @@
+-- V7 create datasets
+CREATE TABLE datasets (
+    id BIGINT PRIMARY KEY GENERATED ALWAYS AS IDENTITY,
+    id INTEGER NOT NULL,
+    name VARCHAR(255) NOT NULL UNIQUE,
+    description VARCHAR(255) NOT NULL
+);
+

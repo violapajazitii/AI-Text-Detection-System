@@ -1,0 +1,17 @@
+# Build
+build/
+.gradle/
+*.jar
+
+# Secrets
+.env
+*.env
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
