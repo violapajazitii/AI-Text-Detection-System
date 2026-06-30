@@ -1,7 +1,7 @@
 package io.backend.generated.text.detection.dto;
 
 import jakarta.validation.constraints.*;
-
+import io.backend.generated.text.detection.entity.UserRole;
 
 /**
  * UserDTO DTO.
